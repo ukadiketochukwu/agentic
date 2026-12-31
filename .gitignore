@@ -1,0 +1,5 @@
+.env
+STOP
+logs/
+memory/
+__pycache__/
